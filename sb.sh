@@ -368,26 +368,26 @@ main() {
         echo "========================================"
         echo "  sing-box + Cloudflare Tunnel 管理脚本"
         echo "========================================"
-        echo "  a. 安装 sing-box 和 cloudflared (到 /root/sb)"
-        echo "  b. 启动 / 停止 / 重启 / 查看日志"
-        echo "  c. 卸载并彻底删除二进制、配置及自启动文件"
-        echo "  d. 查看当前节点配置信息 (端口/UUID/Path)"
+        echo "  1. 安装 sing-box 和 cloudflared (到 /root/sb)"
+        echo "  2. 启动 / 停止 / 重启 / 查看日志"
+        echo "  3. 卸载并彻底删除二进制、配置及自启动文件"
+        echo "  4. 查看当前节点配置信息 (端口/UUID/Path)"
         echo "  0. 退出脚本"
         echo "========================================"
-        printf "请输入选项 [a/b/c/d/0]: "
+        printf "请输入选项 [1/2/3/4/0]: "
         read -r choice
 
         case "$choice" in
-            a|A) do_install ;;
-            b|B) do_manage ;;
-            c|C) do_uninstall ;;
-            d|D) do_show_info ;;
+            1) do_install ;;
+            2) do_manage ;;
+            3) do_uninstall ;;
+            4) do_show_info ;;
             0)
                 echo "退出脚本。"
                 exit 0
                 ;;
             *)
-                echo "输入有误，请输入 a、b、c、d 或 0。"
+                echo "输入有误，请输入 1、2、3、4 或 0。"
                 ;;
         esac
     done
